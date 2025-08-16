@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    // Step 1: पहले Adsterra Smartlink खुलेगा
+    window.location.href = "https://sidewaysinjure.com/a5c516e1?key=24c7a4baae581248207d97304a730e04";
+
+    // Step 2: 5 सेकंड बाद PDF खुलेगा
+    setTimeout(function(){
+      window.location.href = "https://drive.google.com/file/d/1iCYPXwFToppDxvLHhQNdq3rGLrp9nlYl/view?usp=sharing";
+    }, 5000);
+  </script>
+</head>
+<body>
+  <p>Redirecting... कृपया थोड़ी देर प्रतीक्षा करें।</p>
+</body>
+</html>
